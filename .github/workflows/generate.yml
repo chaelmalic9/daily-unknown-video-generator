@@ -1,0 +1,43 @@
+
+name: Generate Daily Unknown Short
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate video
+        run: python main.py
+        env:
+          TTS_VOICE: en-US-GuyNeural
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-unknown-short
+          path: output/
+          retention-days: 14
