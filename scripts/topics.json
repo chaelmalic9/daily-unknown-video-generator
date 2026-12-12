@@ -1,0 +1,24 @@
+
+[
+  {
+    "id": "ocean-sound",
+    "title": "THE OCEAN THAT SINGS",
+    "narration": "The ocean can make sounds that seem almost otherworldly. In the deep sea, moving ice, shifting seafloor activity, and marine animals create strange underwater noises. The deep ocean is far from silent.",
+    "description": "The deep ocean is full of natural sounds.",
+    "source": "https://oceanservice.noaa.gov/facts/sound.html"
+  },
+  {
+    "id": "venus-day",
+    "title": "A DAY LONGER THAN A YEAR",
+    "narration": "Imagine a planet where one day lasts longer than its year. That's Venus. It takes about 243 Earth days to rotate once, but only about 225 Earth days to orbit the Sun.",
+    "description": "Venus rotates more slowly than it orbits the Sun.",
+    "source": "https://science.nasa.gov/venus/venus-facts/"
+  },
+  {
+    "id": "octopus-hearts",
+    "title": "THE OCTOPUS HAS THREE HEARTS",
+    "narration": "An octopus has three hearts. Two pump blood toward the gills, while the third sends blood around the body. Even stranger, the heart supplying the body stops beating when the octopus swims.",
+    "description": "Octopuses have three hearts.",
+    "source": "https://ocean.si.edu/ocean-life/invertebrates/cephalopods"
+  }
+]
